@@ -1,0 +1,15 @@
+.button {
+  font-size: 20px;
+  padding: 10px 20px;
+  background-color: #fff;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  min-width: 180px;
+  cursor: pointer; 
+
+  .buttonInner {
+    color: #000;
+  }
+}
+
